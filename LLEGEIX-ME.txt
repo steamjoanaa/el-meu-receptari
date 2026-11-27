@@ -1,0 +1,25 @@
+EL MEU RECEPTARI — V2 (prototip)
+
+1. WINDOWS
+Descomprimeix el ZIP i obre index.html amb Edge o Chrome. Prem Afegir amb IA i enganxa el JSON de PROVA-IA.json (obre'l amb el Bloc de notes). Prem Revisar i guardar, comprova els camps i Guarda recepta. Les dades es guarden al navegador.
+
+2. PUBLICAR GRATIS
+Crea un compte gratuït a github.com i un repositori públic anomenat receptari. Puja index.html, manifest.json, sw.js i icon.png (no cal publicar les instruccions). A Settings > Pages, tria Deploy from a branch, main, / (root), Save. GitHub mostrarà l'adreça HTTPS. Només es publica el codi; les receptes no es pugen al repositori. No publiquis còpies de seguretat personals.
+Al mòbil, obre l'adreça amb Safari > Compartir > Afegir a la pantalla d'inici. Obre l'aplicació una vegada amb Internet. Les dades no es traslladen automàticament de Windows a l'iPhone: exporta/importa la còpia si cal.
+
+3. DRECERA GRATUÏTA (configuració manual a l'iPhone)
+Requereix Apple Intelligence activada, un iPhone compatible, iOS 26 o posterior amb l'acció Utilitzar model i idioma compatible del dispositiu i Siri (per exemple castellà). El català de la resposta s'ha de provar.
+A Dreceres crea «Guardar recepta». Activa Mostrar al full de compartir i accepta URL i text. Afegeix aquestes accions (els noms poden variar segons l'idioma):
+- Obtenir URL de l'entrada de la drecera; desa-la en una variable Enllaç.
+- Demanar entrada de tipus text: «Enganxa la descripció o transcripció de la recepta». Si ja tens text compartit, pots fer-lo servir com a entrada en lloc de demanar-lo.
+- Text: enganxa el contingut de PROMPT-IA.txt i afegeix al final la variable de text de la recepta.
+- Utilitzar model (Use Model): tria Al dispositiu (On-Device) i passa el text anterior.
+- Copiar al porta-retalls la resposta del model.
+- Mostrar avís: «Obre El meu receptari, prem Afegir amb IA, enganxa la resposta i comprova l'enllaç original.»
+Opcional: abans de copiar, demana al model que inclogui la variable Enllaç al camp url; comprova que coincideix amb l'original. Si no, enganxa l'enllaç al camp separat de l'aplicació.
+
+4. ÚS
+Comparteix un vídeo, selecciona Guardar recepta, proporciona la descripció o transcripció, obre l'aplicació i enganxa la resposta. Revisa i guarda. També pots importar manualment el text JSON. La drecera no està instal·lada ni signada: cal crear-la a l'iPhone. Aquesta versió no descarrega ni transcriu directament els vídeos; els enllaços sols no donen accés al contingut. Per a vídeos autoritzats, es pot obtenir la transcripció amb eines del dispositiu quan siguin compatibles i enganxar-la.
+
+5. PRIVACITAT I COST
+Sense API de pagament, sense servidor de dades propi. El model local no té un cost per consulta. GitHub Pages és gratuït amb repositori públic segons les condicions actuals. Les receptes es guarden al dispositiu; fes còpies de seguretat regulars.
